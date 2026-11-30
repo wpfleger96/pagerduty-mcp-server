@@ -15,10 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event.pull_request.user.login == 'renovate[bot]'
     steps:
-      # Renovate enables GitHub native auto-merge only on updates it deems safe
-      # (non-major, non-Actions, non-runtime per the shared preset). Supplying the
-      # one required approval lets that auto-merge complete once CI passes; PRs
-      # without auto-merge enabled are left for a human.
+      # Renovate enables auto-merge only on updates it deems safe; the approval lets it
+      # complete. PRs without auto-merge are left for a human.
       - name: Approve if auto-merge is enabled
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -37,8 +35,7 @@ jobs:
     steps:
       - name: Fetch Dependabot metadata
         id: meta
-        # Pinned by SHA: this job runs on pull_request_target with a write token
-        # and its output decides auto-merge, so a moved tag must not run here.
+        # Pinned by SHA: runs on pull_request_target with a write token.
         uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
