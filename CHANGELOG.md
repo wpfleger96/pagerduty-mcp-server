@@ -1,5 +1,24 @@
 # CHANGELOG
 
+## [4.1.2](https://github.com/wpfleger96/pagerduty-mcp-server/compare/v4.1.1...v4.1.2) (2026-12-02)
+
+
+### Chores
+
+* **deps:** Lock file maintenance ([#125](https://github.com/wpfleger96/pagerduty-mcp-server/issues/125)) ([7f17237](https://github.com/wpfleger96/pagerduty-mcp-server/commit/7f172375ea55d125ff199f476949b97f77dc1705))
+* **deps:** Lock file maintenance ([#126](https://github.com/wpfleger96/pagerduty-mcp-server/issues/126)) ([11cf691](https://github.com/wpfleger96/pagerduty-mcp-server/commit/11cf69108d6c4bdf1e9f16f3462459a3b96e3e7c))
+* **deps:** Lock file maintenance ([#127](https://github.com/wpfleger96/pagerduty-mcp-server/issues/127)) ([77693aa](https://github.com/wpfleger96/pagerduty-mcp-server/commit/77693aa2f1d0f318e4c3e9c158a0cb1c5017932b))
+* **deps:** Lock file maintenance ([#128](https://github.com/wpfleger96/pagerduty-mcp-server/issues/128)) ([0a9b90c](https://github.com/wpfleger96/pagerduty-mcp-server/commit/0a9b90c7c486c6e37bf02ffec6b339989d621f7a))
+
+
+### Continuous Integration
+
+* sync CI workflow ([7820a27](https://github.com/wpfleger96/pagerduty-mcp-server/commit/7820a27888fb69c1427d67f0bdacc5fb94ffff52))
+* sync publish workflow ([7774239](https://github.com/wpfleger96/pagerduty-mcp-server/commit/7774239dd649e88ddbfbd17021a3e69afe58a270))
+* sync release workflow ([c0c1075](https://github.com/wpfleger96/pagerduty-mcp-server/commit/c0c1075544e3525588d3f3ba080c7c486bf0a089))
+* sync shared files ([43c87e3](https://github.com/wpfleger96/pagerduty-mcp-server/commit/43c87e353e377063a7b1fe6a826a489898149113))
+* sync shared files ([60bdfd7](https://github.com/wpfleger96/pagerduty-mcp-server/commit/60bdfd7e6f2b0c871256de3850be246895404c51))
+
 ## [4.1.1](https://github.com/wpfleger96/pagerduty-mcp-server/compare/v4.1.0...v4.1.1) (2026-11-19)
 
 
