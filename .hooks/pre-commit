@@ -20,7 +20,7 @@ env -u GIT_ALTERNATE_OBJECT_DIRECTORIES -u GIT_COMMON_DIR -u GIT_CONFIG \
 
 while IFS= read -r file; do
     if [ -n "$file" ] && [ -f "$file" ]; then
-        if echo "$UNSTAGED_BEFORE" | grep -qxF "$file" 2>/dev/null; then
+        if grep -qxF "$file" <<<"$UNSTAGED_BEFORE" 2>/dev/null; then
             echo "Skipping re-stage (has prior unstaged changes): $file"
         else
             echo "Re-staging formatted/linted file: $file"
