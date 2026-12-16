@@ -120,4 +120,4 @@ All responses follow this structure:
   - `fix:` → patch version
   - `BREAKING CHANGE:` → major version
 - The [shared-release.yml](mdc:.github/workflows/shared-release.yml) workflow automatically updates [CHANGELOG.md](mdc:CHANGELOG.md) and GitHub releases based on Conventional Commit messages
-- The [publish.yml](mdc:.github/workflows/publish.yml) workflow automatically publishes new releases to PyPi after the Release workflow runs
+- The [shared-publish.yml](mdc:.github/workflows/shared-publish.yml) workflow automatically publishes new releases to PyPi after the Release workflow runs
