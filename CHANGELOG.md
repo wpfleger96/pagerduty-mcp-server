@@ -1,5 +1,44 @@
 # CHANGELOG
 
+## [4.1.2](https://github.com/wpfleger96/pagerduty-mcp-server/compare/v4.1.1...v4.1.2) (2027-01-02)
+
+
+### Chores
+
+* **deps:** Lock file maintenance ([#125](https://github.com/wpfleger96/pagerduty-mcp-server/issues/125)) ([7f17237](https://github.com/wpfleger96/pagerduty-mcp-server/commit/7f172375ea55d125ff199f476949b97f77dc1705))
+* **deps:** Lock file maintenance ([#126](https://github.com/wpfleger96/pagerduty-mcp-server/issues/126)) ([11cf691](https://github.com/wpfleger96/pagerduty-mcp-server/commit/11cf69108d6c4bdf1e9f16f3462459a3b96e3e7c))
+* **deps:** Lock file maintenance ([#127](https://github.com/wpfleger96/pagerduty-mcp-server/issues/127)) ([77693aa](https://github.com/wpfleger96/pagerduty-mcp-server/commit/77693aa2f1d0f318e4c3e9c158a0cb1c5017932b))
+* **deps:** Lock file maintenance ([#128](https://github.com/wpfleger96/pagerduty-mcp-server/issues/128)) ([0a9b90c](https://github.com/wpfleger96/pagerduty-mcp-server/commit/0a9b90c7c486c6e37bf02ffec6b339989d621f7a))
+* **deps:** Lock file maintenance ([#130](https://github.com/wpfleger96/pagerduty-mcp-server/issues/130)) ([6fc3f42](https://github.com/wpfleger96/pagerduty-mcp-server/commit/6fc3f42b702dbcb1fd3e8a3c10dd2466662234ff))
+* **deps:** Lock file maintenance ([#131](https://github.com/wpfleger96/pagerduty-mcp-server/issues/131)) ([723c702](https://github.com/wpfleger96/pagerduty-mcp-server/commit/723c7024d67f7d7150107c34a93fc64fdb7bb45d))
+* **deps:** Lock file maintenance ([#132](https://github.com/wpfleger96/pagerduty-mcp-server/issues/132)) ([4e29d5f](https://github.com/wpfleger96/pagerduty-mcp-server/commit/4e29d5f62619e7f1d6047fe61b7fe1bf51242d58))
+* sync pre-commit hook ([b801a91](https://github.com/wpfleger96/pagerduty-mcp-server/commit/b801a91725db3faa0729f8e0b61d23331e7e0603))
+
+
+### Continuous Integration
+
+* sync CI workflow ([e131513](https://github.com/wpfleger96/pagerduty-mcp-server/commit/e1315135eb72856fb8ee3d527d8b712f81fe50cc))
+* sync CI workflow ([ae622a0](https://github.com/wpfleger96/pagerduty-mcp-server/commit/ae622a063461f50f77c28cba776e64ba2662a7ef))
+* sync CI workflow ([b10d288](https://github.com/wpfleger96/pagerduty-mcp-server/commit/b10d28814fd23c3b3bcc7b00bd6df2e26b69a8ed))
+* sync CI workflow ([7820a27](https://github.com/wpfleger96/pagerduty-mcp-server/commit/7820a27888fb69c1427d67f0bdacc5fb94ffff52))
+* sync publish workflow ([a9749a9](https://github.com/wpfleger96/pagerduty-mcp-server/commit/a9749a9195010f52b29086d6d723261d93bf8dd5))
+* sync publish workflow ([c4b2187](https://github.com/wpfleger96/pagerduty-mcp-server/commit/c4b2187f476666bf3d7ba416d5a1dfecdf7bf65d))
+* sync publish workflow ([3469432](https://github.com/wpfleger96/pagerduty-mcp-server/commit/3469432dd6f0eddbd50cb8513949955928d489ee))
+* sync publish workflow ([7774239](https://github.com/wpfleger96/pagerduty-mcp-server/commit/7774239dd649e88ddbfbd17021a3e69afe58a270))
+* sync release workflow ([ce06f88](https://github.com/wpfleger96/pagerduty-mcp-server/commit/ce06f88b1fe79383ea2539cb44707d867bf9dec2))
+* sync release workflow ([faaad88](https://github.com/wpfleger96/pagerduty-mcp-server/commit/faaad881c53a01fbc86cd14d640e284dadf6e1d4))
+* sync release workflow ([391debd](https://github.com/wpfleger96/pagerduty-mcp-server/commit/391debd8b0450bee60dc25c8c32cf5904fd45cfc))
+* sync release workflow ([c0c1075](https://github.com/wpfleger96/pagerduty-mcp-server/commit/c0c1075544e3525588d3f3ba080c7c486bf0a089))
+* sync shared files ([829c257](https://github.com/wpfleger96/pagerduty-mcp-server/commit/829c257b6905f000411c5cf0453a29747c759982))
+* sync shared files ([d0333c8](https://github.com/wpfleger96/pagerduty-mcp-server/commit/d0333c8da10a44cc0f439dcc27ed3e3077c0329e))
+* sync shared files ([43c87e3](https://github.com/wpfleger96/pagerduty-mcp-server/commit/43c87e353e377063a7b1fe6a826a489898149113))
+* sync shared files ([60bdfd7](https://github.com/wpfleger96/pagerduty-mcp-server/commit/60bdfd7e6f2b0c871256de3850be246895404c51))
+
+
+### Documentation
+
+* point workflow links at the renamed shared workflows ([#129](https://github.com/wpfleger96/pagerduty-mcp-server/issues/129)) ([31674de](https://github.com/wpfleger96/pagerduty-mcp-server/commit/31674de3e37d3f9d414440e96388d72714736a20))
+
 ## [4.1.1](https://github.com/wpfleger96/pagerduty-mcp-server/compare/v4.1.0...v4.1.1) (2026-11-19)
 
 
